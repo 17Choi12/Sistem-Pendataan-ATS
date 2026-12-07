@@ -1,0 +1,8 @@
+{
+  "name": "Pendataan ATS — Sistem Pendataan Anak Tidak Sekolah",
+  "description": "Aplikasi pendataan, pemantauan wilayah, dan ekspor laporan Anak Tidak Sekolah (ATS) berbasis kecamatan dan kelurahan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

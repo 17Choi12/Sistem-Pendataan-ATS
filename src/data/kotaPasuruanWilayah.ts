@@ -1,0 +1,46 @@
+export const KOTA_PASURUAN_WILAYAH: Record<string, readonly string[]> = {
+  'Bugul Kidul': [
+    'Bakalan',
+    'Blandongan',
+    'Bugul Kidul',
+    'Kepel',
+    'Krampyangan',
+    'Tapaan',
+  ],
+  Gadingrejo: [
+    'Bukir',
+    'Gadingrejo',
+    'Gentong',
+    'Karangketug',
+    'Krapyakrejo',
+    'Petahunan',
+    'Randusari',
+    'Sebani',
+  ],
+  Panggungrejo: [
+    'Bangilan',
+    'Bugul Lor',
+    'Kandangsapi',
+    'Karanganyar',
+    'Kebonsari',
+    'Mandaranrejo',
+    'Mayangan',
+    'Ngemplakrejo',
+    'Panggungrejo',
+    'Pekuncen',
+    'Petamanan',
+    'Tambaan',
+    'Trajeng',
+  ],
+  Purworejo: [
+    'Kebonagung',
+    'Pohjentrek',
+    'Purutrejo',
+    'Purworejo',
+    'Sekargadung',
+    'Tembokrejo',
+    'Wirogunan',
+  ],
+};
+
+export const KOTA_PASURUAN_KECAMATAN: readonly string[] = Object.keys(KOTA_PASURUAN_WILAYAH);
